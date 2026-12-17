@@ -5,7 +5,7 @@
 <p align="center">
   <b>Tus vídeos y reels, listos para tu RAG.</b><br>
   <i>De YouTube, Instagram, TikTok y Facebook a Markdown, CSV o Excel, procesado por completo en tu equipo.</i><br>
-  <sub>Versión 1.0.1 · <a href="https://github.com/eyvercv/YouTube2MD/releases/latest">Descargar</a></sub>
+  <sub>Versión 1.1.0 · <a href="https://github.com/eyvercv/YouTube2MD/releases/latest">Descargar</a></sub>
 </p>
 
 <p align="center">
@@ -18,7 +18,7 @@
 <p align="center"><sub><a href="README.md">English</a> · Español · <a href="README-ZH.md">中文</a></sub></p>
 
 <p align="center">
-  <img src="./docs/imagenes/portada-es.png" alt="YouTube2MD: popup claro y oscuro en iPhone" width="900">
+  <img src="./docs/imagenes/portada-es.png" alt="YouTube2MD: popup claro y oscuro" width="900">
 </p>
 
 ## Qué hace
@@ -88,27 +88,23 @@ Pruebas de las funciones puras: `node test.mjs` (fixtures en `test/fixtures/`).
 ## Marca
 
 <p align="center">
-  <img src="./marca/imagenes/marca-portada-es.png" alt="YouTube2MD" width="900">
+  <img src="./docs/imagenes/marca-es.png" alt="Logo de youtube2md sobre noche y sobre nieve" width="900">
 </p>
 
 <p align="center">
-  <img src="./marca/imagenes/marca-paleta-es.png" alt="YouTube2MD: Marca" width="900">
+  <a href="./marca/manual/manual-es.pdf"><b>Manual de marca (PDF)</b></a> · <a href="./marca/logo">Archivos del logo</a> · <a href="./marca/tokens.css">Tokens</a> · <a href="./marca/iconos">Iconos</a>
 </p>
+
+**youtube2md** se escribe en minúsculas, como se teclea. El símbolo es una almohadilla, el título de Markdown, con un play fucsia dentro: el video se vuelve nota. Va sobre una loseta noche, así se lee igual en páginas claras y oscuras. Tarjetas redondeadas, botones en píldora y un solo color fuerte.
 
 <p align="center">
-  <a href="./marca/manual/manual-es.pdf"><b>Manual de marca (PDF)</b></a> · <a href="./marca/logo">Logotipo, isotipo, imagotipo e isologo</a> · <a href="./marca">iconos, ilustraciones, patrones y aplicaciones</a>
+  <img src="./docs/imagenes/paleta-es.png" alt="Paleta Almohadilla: Noche #0E0E13, Panel #18181F, Fucsia #FF3D9A, Fucsia oscuro #8B0D4F, Nieve #FAF7F9" width="760">
 </p>
 
-**YouTube2MD** dice lo que hace: de vídeo a Markdown. El símbolo es una baldosa cuadrada en degradado marino con tres líneas de texto que se acortan, como una nota que se resume. Esquinas rectas en toda la interfaz y paneles de vidrio translúcido.
-
-<p align="center">
-  <img src="./docs/imagenes/paleta-es.png" alt="Paleta cielo tonal: siete tonos de azul de #00131F a #F1F8FC" width="760">
-</p>
-
-- **Paleta cielo tonal**, monocromática en azul. Logo y símbolo en [`marca/`](marca/).
-- **Claro:** fondo `#F1F8FC`, texto `#00131F`, acento `#003D63`, cifras `#1D6390` (6,0:1). Botón principal `#A6D7F0` con texto negro.
-- **Oscuro:** fondo `#00131F`, texto `#F1F8FC`, acento `#A6D7F0`. Todo el texto cumple al menos 4,5:1.
-- **Tipografía:** títulos en serif (Tiempos Headline, con Georgia de respaldo); texto en Helvetica Neue, Inter o Arial.
+- **Paleta:** Noche `#0E0E13` · Panel `#18181F` · Fucsia `#FF3D9A` · Fucsia oscuro `#8B0D4F` · Nieve `#FAF7F9`. El fucsia es el único acento; nunca llena una página.
+- **Claro:** fondo `#FAF7F9`, texto `#0E0E13`, enlaces y cifras `#8B0D4F` (8,7:1). Botón principal fucsia con texto noche (5,9:1).
+- **Oscuro:** fondo `#0E0E13`, texto `#FAF7F9`, acento `#FF3D9A` (5,9:1). Todo el texto cumple al menos 4,5:1.
+- **Tipografía:** [Bricolage Grotesque](https://fonts.google.com/specimen/Bricolage+Grotesque) (OFL), incluida en `fonts/`: títulos 800, texto 400 y 600.
 
 ## Tecnología
 
@@ -122,7 +118,7 @@ Pruebas de las funciones puras: `node test.mjs` (fixtures en `test/fixtures/`).
 
 ## Instalar
 
-1. Descarga `YouTube2MD-1.0.1.zip` de [Releases](https://github.com/eyvercv/YouTube2MD/releases/latest) y descomprímelo (o clona este repositorio).
+1. Descarga `YouTube2MD-1.1.0.zip` de [Releases](https://github.com/eyvercv/YouTube2MD/releases/latest) y descomprímelo (o clona este repositorio).
 2. Abre `chrome://extensions` y activa **Modo de desarrollador**.
 3. **Cargar descomprimida** → elige la carpeta descomprimida.
 4. En el popup, **Save to Downloads** (por defecto) guarda en `Downloads/YouTube2MD/<autor>/` sin pedir permisos. **Another folder** guarda en `<elegida>/YouTube2MD/<autor>/` y la crea si falta. Chrome no deja elegir Descargas, Escritorio ni Documentos tal cual, pero sí cualquier carpeta dentro de ellas.
@@ -133,4 +129,4 @@ No hay claves ni cuentas en este repositorio: la extensión no usa servidor prop
 
 ## Créditos y licencia
 
-Hecho por **eyvercv** ([@eyvercv](https://github.com/eyvercv)). SheetJS se distribuye con su licencia Apache-2.0 (`lib/SHEETJS-LICENSE.txt`). Las capturas usan datos de ejemplo; marcos de iPhone de los mockups de Apple.
+Hecho por **eyvercv** ([@eyvercv](https://github.com/eyvercv)). SheetJS se distribuye con su licencia Apache-2.0 (`lib/SHEETJS-LICENSE.txt`). Bricolage Grotesque se distribuye con la SIL Open Font License (`fonts/OFL-Bricolage.txt`). Las capturas usan datos de ejemplo.

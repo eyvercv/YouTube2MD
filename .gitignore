@@ -17,3 +17,4 @@ tokens.txt
 serviceAccount*.json
 firestore-debug.log
 _metadata/
+brand-identity/

@@ -1,0 +1,73 @@
+<!DOCTYPE html><html lang="en"><head><meta charset="utf-8"><title>YouTube2MD · images</title>
+<style>
+@font-face { font-family: Bricolage; src: url(../../fonts/bricolage.woff2) format("woff2"); font-weight: 200 800; font-stretch: 75% 100%; }
+/* Almohadilla: noche, un fucsia y el # con el play dentro. */
+:root { --noche: #0e0e13; --panel: #18181f; --linea: #2a2a33; --fucsia: #ff3d9a; --fucsia-osc: #8b0d4f; --nieve: #faf7f9; --tenue: #a3a0ab; }
+* { box-sizing: border-box; margin: 0; padding: 0; }
+body { background: var(--noche); color: var(--nieve); font-family: Bricolage, sans-serif; overflow: hidden; position: relative; }
+.bg { position: absolute; inset: 0; background: radial-gradient(ellipse 50% 65% at 72% 45%, rgba(255,61,154,.2), transparent 70%), radial-gradient(ellipse 35% 45% at 0% 100%, rgba(255,61,154,.07), transparent 70%); }
+.card { position: absolute; border-radius: 28px; overflow: hidden; box-shadow: 0 40px 100px rgba(0,0,0,.55), 0 0 0 1px rgba(255,255,255,.08); }
+.card img { display: block; width: 100%; height: 100%; object-fit: cover; object-position: top center; }
+.h { font-weight: 800; font-stretch: 90%; font-variation-settings: "opsz" 96; letter-spacing: -.02em; }
+.lab { position: absolute; font: 700 17px Bricolage; letter-spacing: .18em; text-transform: uppercase; color: var(--fucsia); white-space: nowrap; }
+.chip { display: inline-flex; align-items: center; gap: 10px; height: 48px; padding: 0 24px; border-radius: 999px; background: rgba(255,255,255,.05); border: 1px solid var(--linea); font: 600 20px Bricolage; color: rgba(250,247,249,.9); white-space: nowrap; }
+.chip::before { content: ''; width: 8px; height: 8px; border-radius: 50%; background: var(--fucsia); }
+</style></head><body>
+<script>
+const Q = new URLSearchParams(location.search), M = Q.get('img'), L = Q.get('lang') || 'en';
+const T = {
+  en: { t1: 'Your videos and reels,', t2: 'ready for your RAG.', sub: 'YouTube, Instagram, TikTok and Facebook to Markdown,<br>CSV or Excel. Everything stays on your machine.', chips: ['Free', 'Local', 'No account'],
+    pant: ['Light popup', 'Dark popup', 'Settings'], roles: ['Night: background and tile', 'Panel: dark surfaces', 'Fuchsia: the one accent', 'Dark fuchsia: links on light', 'Snow: text and light ground'],
+    names: ['Night', 'Panel', 'Fuchsia', 'Dark fuchsia', 'Snow'], tipo: 'Typeface', uso: 'Headings 800 · text 400 / 600', muestra: 'Sorted, exported, yours.', sobreOsc: 'On dark: full colour', sobreCla: 'On light: night tile' },
+  es: { t1: 'Tus videos y reels,', t2: 'listos para tu RAG.', sub: 'YouTube, Instagram, TikTok y Facebook a Markdown,<br>CSV o Excel. Todo se queda en tu equipo.', chips: ['Gratis', 'Local', 'Sin cuenta'],
+    pant: ['Popup claro', 'Popup oscuro', 'Ajustes'], roles: ['Noche: fondo y loseta', 'Panel: superficies oscuras', 'Fucsia: el único acento', 'Fucsia oscuro: enlaces en claro', 'Nieve: texto y fondo claro'],
+    names: ['Noche', 'Panel', 'Fucsia', 'Fucsia oscuro', 'Nieve'], tipo: 'Tipografía', uso: 'Títulos 800 · texto 400 / 600', muestra: 'Ordenado, exportado, tuyo.', sobreOsc: 'Sobre oscuro: a color', sobreCla: 'Sobre claro: loseta noche' },
+  zh: { t1: '你的视频和短片，', t2: '直接进入你的 RAG。', sub: 'YouTube、Instagram、TikTok 和 Facebook<br>转为 Markdown、CSV 或 Excel，全部留在本机。', chips: ['免费', '本地', '无需账号'],
+    pant: ['浅色弹窗', '深色弹窗', '设置'], roles: ['夜色：背景与图块', '面板：深色表面', '品红：唯一强调色', '深品红：浅底链接', '雪白：文字与浅底'],
+    names: ['夜色', '面板', '品红', '深品红', '雪白'], tipo: '字体', uso: '标题 800 · 正文 400 / 600', muestra: 'Sorted, exported, yours.', sobreOsc: '深色背景：全彩', sobreCla: '浅色背景：夜色图块' },
+}[L];
+const ZH = L === 'zh' ? ', "Microsoft YaHei", "PingFang SC", sans-serif' : '';
+document.body.style.fontFamily = `Bricolage${ZH}`;
+const HASH = 'M28 8L40 8L38.333 22L64.333 22L66 8L78 8L76.333 22L92 22L92 34L74.905 34L71.095 66L90 66L90 78L69.667 78L68 92L56 92L57.667 78L31.667 78L30 92L18 92L19.667 78L6 78L6 66L21.095 66L24.905 34L8 34L8 22L26.333 22ZM36.905 34L33.095 66L59.095 66L62.905 34L36.905 34Z';
+const TILE = (s) => `<svg width="${s}" height="${s}" viewBox="0 0 100 100"><rect width="100" height="100" rx="22" fill="#0e0e13" stroke="#2a2a33" stroke-width="1.5"/><g transform="translate(20 20) scale(.6)"><path fill="#faf7f9" fill-rule="evenodd" d="${HASH}"/><path fill="#ff3d9a" d="M40 39L59 50L40 61Z"/></g></svg>`;
+const marca = (s, tinta) => `<div style="display:flex;align-items:center;gap:${s * .24}px">${TILE(s)}<span class="h" style="font-size:${s * .62}px;line-height:1;color:${tinta};white-space:nowrap">youtube2md</span></div>`;
+const card = (src, x, y, w, h, pos = 'top center') => `<div class="card" style="left:${x}px;top:${y}px;width:${w}px;height:${h}px"><img src="capturas/${src}.png" style="object-position:${pos}"></div>`;
+let h = '<div class="bg"></div>';
+if (M === 'portada') {
+  document.body.style.cssText += ';width:2400px;height:1260px';
+  h += `<div style="position:absolute;left:150px;top:220px">${marca(120, 'var(--nieve)')}</div>
+  <div class="h" style="position:absolute;left:150px;top:420px;font-size:100px;line-height:1.04;white-space:nowrap">${T.t1}<br><span style="color:var(--fucsia)">${T.t2}</span></div>
+  <div style="position:absolute;left:150px;top:680px;font:400 32px/1.5 Bricolage${ZH};color:var(--tenue);white-space:nowrap">${T.sub}</div>
+  <div style="position:absolute;left:150px;top:880px;display:flex;gap:16px">${T.chips.map((c) => `<span class="chip">${c}</span>`).join('')}</div>`;
+  h += card('claro', 1420, 110, 440, 1040) + card('oscuro', 1910, 190, 440, 1040);
+}
+if (M === 'pantallas') {
+  document.body.style.cssText += ';width:2400px;height:1260px';
+  [['claro', 260, 'top center'], ['oscuro', 960, 'top center'], ['ajustes', 1660, 'bottom center']].forEach(([n, x, pos], i) => {
+    h += card(n, x, 110, 480, 980, pos) + `<div class="lab" style="left:${x}px;top:1124px">${T.pant[i]}</div>`;
+  });
+}
+if (M === 'paleta') {
+  document.body.style.cssText += ';width:1600px;height:640px';
+  const C = [['#0e0e13', '#faf7f9'], ['#18181f', '#faf7f9'], ['#ff3d9a', '#0e0e13'], ['#8b0d4f', '#faf7f9'], ['#faf7f9', '#0e0e13']];
+  h = C.map(([hx, ink], i) => `<div style="position:absolute;left:${i * 320}px;top:0;width:320px;height:440px;background:${hx};color:${ink};${i === 0 ? 'box-shadow:inset 0 0 0 1px #2a2a33;' : ''}">
+    <div style="position:absolute;left:32px;top:40px;right:24px;font:700 16px/1.35 Bricolage${ZH};letter-spacing:.14em;text-transform:uppercase;opacity:.75">${T.roles[i].split(':')[1] || T.roles[i].split('：')[1]}</div>
+    <div class="h" style="position:absolute;left:32px;bottom:76px;font-size:32px">${T.names[i]}</div>
+    <div style="position:absolute;left:32px;bottom:34px;font:600 24px Bricolage;letter-spacing:.06em">${hx.toUpperCase()}</div></div>`).join('');
+  h += `<div style="position:absolute;left:0;top:440px;width:1600px;height:200px;background:#0e0e13;box-shadow:inset 0 1px 0 #2a2a33">
+    <div class="lab" style="left:32px;top:30px">${T.tipo}</div>
+    <div class="h" style="position:absolute;left:32px;top:68px;font-size:54px;line-height:1;white-space:nowrap">Bricolage Grotesque</div>
+    <div style="position:absolute;left:32px;top:146px;font:400 21px Bricolage${ZH};color:var(--tenue)">${T.uso}</div>
+    <div class="h" style="position:absolute;left:760px;top:72px;font-size:52px;line-height:1;color:var(--fucsia);white-space:nowrap">${T.muestra}</div>
+    <div style="position:absolute;left:760px;top:146px;font:400 21px Bricolage;color:rgba(250,247,249,.75);white-space:nowrap">Aa Bb Cc 0123456789 · # .md .csv .xlsx</div></div>`;
+}
+if (M === 'marca') {
+  // A color sobre noche; sobre claro el logo conserva su loseta noche (el fucsia sobre nieve no llega a 3:1 como texto).
+  document.body.style.cssText += ';width:1600px;height:640px';
+  h = `<div style="position:absolute;left:0;top:0;width:800px;height:640px;background:#0e0e13;display:grid;place-items:center"><div style="position:absolute;inset:0;background:radial-gradient(ellipse 60% 60% at 50% 50%, rgba(255,61,154,.16), transparent 70%)"></div><div style="position:relative">${marca(120, '#faf7f9')}</div></div>
+  <div style="position:absolute;left:800px;top:0;width:800px;height:640px;background:#faf7f9;display:grid;place-items:center">${marca(120, '#0e0e13')}</div>
+  <div class="lab" style="left:48px;top:40px">${T.sobreOsc}</div><div class="lab" style="left:848px;top:40px;color:#8b0d4f">${T.sobreCla}</div>`;
+}
+document.body.innerHTML = h;
+window.listo = Promise.all([document.fonts.load('800 20px Bricolage'), document.fonts.load('400 20px Bricolage'), ...[...document.images].map((i) => i.decode())]).then(() => document.fonts.ready);
+</script></body></html>

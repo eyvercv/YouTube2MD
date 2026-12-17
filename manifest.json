@@ -2,7 +2,7 @@
   "manifest_version": 3,
   "name": "YouTube2MD",
   "short_name": "YouTube2MD",
-  "version": "1.0.1",
+  "version": "1.1.0",
   "homepage_url": "https://github.com/eyvercv/YouTube2MD",
   "description": "Sort, filter and export YouTube, Instagram, TikTok and Facebook to Markdown, CSV and Excel for your local RAG. Free, runs on your machine.",
   "permissions": ["storage", "unlimitedStorage", "downloads", "offscreen", "declarativeNetRequest", "contextMenus"],
@@ -16,6 +16,7 @@
     { "matches": ["*://www.instagram.com/*", "*://www.tiktok.com/*", "*://www.facebook.com/*"], "js": ["hook.js"], "run_at": "document_start", "world": "MAIN" },
     { "matches": ["*://www.instagram.com/*", "*://www.tiktok.com/*", "*://www.facebook.com/*"], "js": ["parser.js", "sort.js", "platforms.js", "panel.js", "social.js"], "css": ["styles.css"], "run_at": "document_idle" }
   ],
+  "web_accessible_resources": [{ "resources": ["fonts/bricolage.woff2"], "matches": ["*://www.youtube.com/*", "*://www.instagram.com/*", "*://www.tiktok.com/*", "*://www.facebook.com/*"] }],
   "declarative_net_request": { "rule_resources": [{ "id": "tiktok_referer", "enabled": true, "path": "rules.json" }] },
   "action": {
     "default_popup": "popup.html",

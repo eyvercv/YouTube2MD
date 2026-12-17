@@ -5,7 +5,7 @@
 <p align="center">
   <b>Your videos and reels, ready for your RAG.</b><br>
   <i>YouTube, Instagram, TikTok and Facebook to Markdown, CSV or Excel, processed entirely on your machine.</i><br>
-  <sub>Version 1.0.1 · <a href="https://github.com/eyvercv/YouTube2MD/releases/latest">Download</a></sub>
+  <sub>Version 1.1.0 · <a href="https://github.com/eyvercv/YouTube2MD/releases/latest">Download</a></sub>
 </p>
 
 <p align="center">
@@ -18,7 +18,7 @@
 <p align="center"><sub>English · <a href="README-ES.md">Español</a> · <a href="README-ZH.md">中文</a></sub></p>
 
 <p align="center">
-  <img src="./docs/imagenes/portada.png" alt="YouTube2MD: light and dark popup on iPhone" width="900">
+  <img src="./docs/imagenes/portada.png" alt="YouTube2MD: light and dark popup" width="900">
 </p>
 
 ## What it does
@@ -86,27 +86,23 @@ Each `.md` is named `YYYY-MM-DD - Title [ID].md`. The history (`chrome.storage.l
 ## Brand
 
 <p align="center">
-  <img src="./marca/imagenes/marca-portada-en.png" alt="YouTube2MD" width="900">
+  <img src="./docs/imagenes/marca.png" alt="youtube2md logo on night and on snow" width="900">
 </p>
 
 <p align="center">
-  <img src="./marca/imagenes/marca-paleta-en.png" alt="YouTube2MD: Brand" width="900">
+  <a href="./marca/manual/manual-es.pdf"><b>Brand guidelines (PDF, Spanish)</b></a> · <a href="./marca/logo">Logo files</a> · <a href="./marca/tokens.css">Tokens</a> · <a href="./marca/iconos">Icons</a>
 </p>
+
+**youtube2md** is written in lowercase, as you would type it. The symbol is a hash, the Markdown heading, with a fuchsia play inside it: the video becomes a note. It sits on a night tile, so it reads the same on light and dark pages. Rounded cards, pill buttons and one loud colour.
 
 <p align="center">
-  <a href="./marca/manual/manual-en.pdf"><b>Brand guidelines (PDF)</b></a> · <a href="./marca/logo">Wordmark, symbol, combination mark and emblem</a> · <a href="./marca">icons, illustrations, patterns and applications</a>
+  <img src="./docs/imagenes/paleta.png" alt="Almohadilla palette: Night #0E0E13, Panel #18181F, Fuchsia #FF3D9A, Dark fuchsia #8B0D4F, Snow #FAF7F9" width="760">
 </p>
 
-**YouTube2MD** says what it does: from video to Markdown. The symbol is a square tile in a navy gradient with three shrinking text lines, like a note being summarised. Square corners across the interface and translucent glass panels.
-
-<p align="center">
-  <img src="./docs/imagenes/paleta.png" alt="Sky tonal palette: seven blues from #00131F to #F1F8FC" width="760">
-</p>
-
-- **Sky tonal palette**, monochrome blue. Logo and symbol in [`marca/`](marca/).
-- **Light:** background `#F1F8FC`, text `#00131F`, accent `#003D63`, figures `#1D6390` (6.0:1). Primary button `#A6D7F0` with black text.
-- **Dark:** background `#00131F`, text `#F1F8FC`, accent `#A6D7F0`. All text meets at least 4.5:1.
-- **Type:** serif headings (Tiempos Headline, Georgia fallback); body in Helvetica Neue, Inter or Arial.
+- **Palette:** Night `#0E0E13` · Panel `#18181F` · Fuchsia `#FF3D9A` · Dark fuchsia `#8B0D4F` · Snow `#FAF7F9`. Fuchsia is the only accent; it never fills a page.
+- **Light:** background `#FAF7F9`, text `#0E0E13`, links and figures `#8B0D4F` (8.7:1). Primary button fuchsia with night text (5.9:1).
+- **Dark:** background `#0E0E13`, text `#FAF7F9`, accent `#FF3D9A` (5.9:1). All text meets at least 4.5:1.
+- **Type:** [Bricolage Grotesque](https://fonts.google.com/specimen/Bricolage+Grotesque) (OFL), bundled in `fonts/`: headings 800, text 400 and 600.
 
 ## Tech stack
 
@@ -120,7 +116,7 @@ Each `.md` is named `YYYY-MM-DD - Title [ID].md`. The history (`chrome.storage.l
 
 ## Install
 
-1. Download `YouTube2MD-1.0.1.zip` from [Releases](https://github.com/eyvercv/YouTube2MD/releases/latest) and unzip it (or clone this repository).
+1. Download `YouTube2MD-1.1.0.zip` from [Releases](https://github.com/eyvercv/YouTube2MD/releases/latest) and unzip it (or clone this repository).
 2. Open `chrome://extensions` and turn on **Developer mode**.
 3. **Load unpacked** → pick the unzipped folder.
 4. In the popup, **Save to Downloads** (default) saves to `Downloads/YouTube2MD/<author>/` without asking for permissions. **Another folder** saves to `<chosen>/YouTube2MD/<author>/` and creates it if missing. Chrome does not allow picking Downloads, Desktop or Documents themselves, but any folder inside them works.
@@ -131,4 +127,4 @@ No keys or accounts live in this repository: the extension has no server of its 
 
 ## Credits and license
 
-Made by **eyvercv** ([@eyvercv](https://github.com/eyvercv)). SheetJS ships under its Apache-2.0 license (`lib/SHEETJS-LICENSE.txt`). Screenshots use sample data; iPhone frames from Apple mockups.
+Made by **eyvercv** ([@eyvercv](https://github.com/eyvercv)). SheetJS ships under its Apache-2.0 license (`lib/SHEETJS-LICENSE.txt`). Bricolage Grotesque ships under the SIL Open Font License (`fonts/OFL-Bricolage.txt`). Screenshots use sample data.
