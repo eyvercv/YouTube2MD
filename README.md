@@ -5,7 +5,7 @@
 <p align="center">
   <b>Your videos and reels, ready for your RAG.</b><br>
   <i>YouTube, Instagram, TikTok and Facebook to Markdown, CSV or Excel, processed entirely on your machine.</i><br>
-  <sub>Version 1.1.0 · <a href="https://github.com/eyvercv/YouTube2MD/releases/latest">Download</a></sub>
+  <sub>Version 1.1.1 · <a href="https://github.com/eyvercv/YouTube2MD/releases/latest">Download</a></sub>
 </p>
 
 <p align="center">
@@ -104,6 +104,11 @@ Each `.md` is named `YYYY-MM-DD - Title [ID].md`. The history (`chrome.storage.l
 - **Dark:** background `#0E0E13`, text `#FAF7F9`, accent `#FF3D9A` (5.9:1). All text meets at least 4.5:1.
 - **Type:** [Bricolage Grotesque](https://fonts.google.com/specimen/Bricolage+Grotesque) (OFL), bundled in `fonts/`: headings 800, text 400 and 600.
 
+<p align="center">
+  <a href="./marca/video/youtube2md-en.mp4"><img src="./marca/video/youtube2md-en.webp" alt="Watch the video" width="900"></a>
+  <br><a href="./marca/video/youtube2md-en.mp4">▶ Watch the video</a>
+</p>
+
 ## Tech stack
 
 | Layer | Choice |
@@ -116,7 +121,7 @@ Each `.md` is named `YYYY-MM-DD - Title [ID].md`. The history (`chrome.storage.l
 
 ## Install
 
-1. Download `YouTube2MD-1.1.0.zip` from [Releases](https://github.com/eyvercv/YouTube2MD/releases/latest) and unzip it (or clone this repository).
+1. Download `YouTube2MD-1.1.1.zip` from [Releases](https://github.com/eyvercv/YouTube2MD/releases/latest) and unzip it (or clone this repository).
 2. Open `chrome://extensions` and turn on **Developer mode**.
 3. **Load unpacked** → pick the unzipped folder.
 4. In the popup, **Save to Downloads** (default) saves to `Downloads/YouTube2MD/<author>/` without asking for permissions. **Another folder** saves to `<chosen>/YouTube2MD/<author>/` and creates it if missing. Chrome does not allow picking Downloads, Desktop or Documents themselves, but any folder inside them works.

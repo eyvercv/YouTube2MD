@@ -2,7 +2,7 @@
   "manifest_version": 3,
   "name": "YouTube2MD",
   "short_name": "YouTube2MD",
-  "version": "1.1.0",
+  "version": "1.1.1",
   "homepage_url": "https://github.com/eyvercv/YouTube2MD",
   "description": "Sort, filter and export YouTube, Instagram, TikTok and Facebook to Markdown, CSV and Excel for your local RAG. Free, runs on your machine.",
   "permissions": ["storage", "unlimitedStorage", "downloads", "offscreen", "declarativeNetRequest", "contextMenus"],

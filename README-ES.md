@@ -5,7 +5,7 @@
 <p align="center">
   <b>Tus vídeos y reels, listos para tu RAG.</b><br>
   <i>De YouTube, Instagram, TikTok y Facebook a Markdown, CSV o Excel, procesado por completo en tu equipo.</i><br>
-  <sub>Versión 1.1.0 · <a href="https://github.com/eyvercv/YouTube2MD/releases/latest">Descargar</a></sub>
+  <sub>Versión 1.1.1 · <a href="https://github.com/eyvercv/YouTube2MD/releases/latest">Descargar</a></sub>
 </p>
 
 <p align="center">
@@ -106,6 +106,11 @@ Pruebas de las funciones puras: `node test.mjs` (fixtures en `test/fixtures/`).
 - **Oscuro:** fondo `#0E0E13`, texto `#FAF7F9`, acento `#FF3D9A` (5,9:1). Todo el texto cumple al menos 4,5:1.
 - **Tipografía:** [Bricolage Grotesque](https://fonts.google.com/specimen/Bricolage+Grotesque) (OFL), incluida en `fonts/`: títulos 800, texto 400 y 600.
 
+<p align="center">
+  <a href="./marca/video/youtube2md-es.mp4"><img src="./marca/video/youtube2md-es.webp" alt="Ver el video" width="900"></a>
+  <br><a href="./marca/video/youtube2md-es.mp4">▶ Ver el video</a>
+</p>
+
 ## Tecnología
 
 | Capa | Elección |
@@ -118,7 +123,7 @@ Pruebas de las funciones puras: `node test.mjs` (fixtures en `test/fixtures/`).
 
 ## Instalar
 
-1. Descarga `YouTube2MD-1.1.0.zip` de [Releases](https://github.com/eyvercv/YouTube2MD/releases/latest) y descomprímelo (o clona este repositorio).
+1. Descarga `YouTube2MD-1.1.1.zip` de [Releases](https://github.com/eyvercv/YouTube2MD/releases/latest) y descomprímelo (o clona este repositorio).
 2. Abre `chrome://extensions` y activa **Modo de desarrollador**.
 3. **Cargar descomprimida** → elige la carpeta descomprimida.
 4. En el popup, **Save to Downloads** (por defecto) guarda en `Downloads/YouTube2MD/<autor>/` sin pedir permisos. **Another folder** guarda en `<elegida>/YouTube2MD/<autor>/` y la crea si falta. Chrome no deja elegir Descargas, Escritorio ni Documentos tal cual, pero sí cualquier carpeta dentro de ellas.

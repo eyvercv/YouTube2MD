@@ -5,7 +5,7 @@
 <p align="center">
   <b>你的视频和短片，随时可用于 RAG。</b><br>
   <i>将 YouTube、Instagram、TikTok 和 Facebook 导出为 Markdown、CSV 或 Excel，全程在你的电脑上处理。</i><br>
-  <sub>版本 1.1.0 · <a href="https://github.com/eyvercv/YouTube2MD/releases/latest">下载</a></sub>
+  <sub>版本 1.1.1 · <a href="https://github.com/eyvercv/YouTube2MD/releases/latest">下载</a></sub>
 </p>
 
 <p align="center">
@@ -104,6 +104,11 @@ YouTube2MD 是一个 Chrome 扩展，可对 **YouTube、Instagram、TikTok 和 F
 - **深色：** 背景 `#0E0E13`，文字 `#FAF7F9`，强调色 `#FF3D9A`（5.9:1）。所有文字对比度至少 4.5:1。
 - **字体：** [Bricolage Grotesque](https://fonts.google.com/specimen/Bricolage+Grotesque)（OFL），已包含在 `fonts/`：标题 800，正文 400 和 600。
 
+<p align="center">
+  <a href="./marca/video/youtube2md-zh.mp4"><img src="./marca/video/youtube2md-zh.webp" alt="观看视频" width="900"></a>
+  <br><a href="./marca/video/youtube2md-zh.mp4">▶ 观看视频</a>
+</p>
+
 ## 技术栈
 
 | 层 | 选择 |
@@ -116,7 +121,7 @@ YouTube2MD 是一个 Chrome 扩展，可对 **YouTube、Instagram、TikTok 和 F
 
 ## 安装
 
-1. 从 [Releases](https://github.com/eyvercv/YouTube2MD/releases/latest) 下载 `YouTube2MD-1.1.0.zip` 并解压（或克隆本仓库）。
+1. 从 [Releases](https://github.com/eyvercv/YouTube2MD/releases/latest) 下载 `YouTube2MD-1.1.1.zip` 并解压（或克隆本仓库）。
 2. 打开 `chrome://extensions` 并开启 **开发者模式**。
 3. **加载已解压的扩展程序** → 选择解压后的文件夹。
 4. 在弹窗中，**Save to Downloads**（默认）保存到 `Downloads/YouTube2MD/<author>/`，无需任何权限。**Another folder** 保存到 `<所选文件夹>/YouTube2MD/<author>/`，不存在时会自动创建。Chrome 不允许直接选择「下载」「桌面」或「文档」本身，但它们里面的任何文件夹都可以。

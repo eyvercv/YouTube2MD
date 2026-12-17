@@ -1,0 +1,162 @@
+<!doctype html>
+<!-- Almohadilla: la almohadilla con su play abre cada escena; noche, nieve y un solo fucsia. Textos en T. -->
+<html><head><meta charset="utf-8"><title>YouTube2MD · presentación</title>
+<style>
+@font-face { font-family: Brico; src: url(../../fonts/bricolage.woff2); font-weight: 200 800; }
+:root { --noche: #0e0e13; --panel: #18181f; --fucsia: #ff3d9a; --oscuro: #8b0d4f; --nieve: #faf7f9; --gris: #a3a0ab; }
+* { box-sizing: border-box; margin: 0; padding: 0; }
+body { width: 1920px; height: 1080px; overflow: hidden; background: var(--noche); color: var(--nieve); font-family: Brico, 'Microsoft YaHei', sans-serif; }
+section { position: absolute; inset: 0; display: none; overflow: hidden; }
+section > * { position: absolute; }
+h2 { font-weight: 800; font-size: 96px; line-height: 1.08; letter-spacing: -.035em; white-space: nowrap; }
+.acento { color: var(--fucsia); }
+.pal { display: inline-block; overflow: hidden; padding: .1em .03em .2em; margin: -.1em -.03em -.2em; vertical-align: top; }
+.pal > i { display: inline-block; font-style: normal; }
+.brillo { inset: 0; background: radial-gradient(55% 65% at var(--x, 70%) var(--y, 60%), #3a1027 0%, rgba(58, 16, 39, 0) 72%); }
+.rec { position: absolute; background-repeat: no-repeat; }
+.ico { position: absolute; width: 116px; height: 116px; border-radius: 27px; overflow: hidden; }
+.ico svg { width: 100%; height: 100%; display: block; }
+#dock { left: 614px; top: 462px; width: 692px; height: 156px; border-radius: 44px; background: rgba(255, 255, 255, .62); box-shadow: 0 30px 80px rgba(40, 20, 40, .14), inset 0 0 0 1px rgba(255, 255, 255, .8); }
+#md { left: 940px; top: 150px; width: 860px; height: 780px; border-radius: 32px; background: var(--panel); box-shadow: 0 60px 140px rgba(0, 0, 0, .55), inset 0 0 0 1px #2a2a33; overflow: hidden; }
+#md .fn { height: 74px; padding: 0 36px; display: flex; align-items: center; gap: 14px; font: 600 24px Brico; color: var(--gris); border-bottom: 1px solid #2a2a33; }
+#md .fn b { width: 14px; height: 14px; border-radius: 50%; background: #2e2e38; }
+#cod { padding: 30px 44px; font: 25px/40px Consolas, 'Cascadia Mono', monospace; white-space: pre; }
+#cod div { height: 40px; } .g { color: #6c6977; } .k { color: var(--fucsia); } .h { color: var(--nieve); font-weight: 700; } .t { color: #cfccd6; }
+#lista > div { position: absolute; left: 0; width: 1920px; text-align: center; font-weight: 800; font-size: 132px; line-height: 160px; height: 160px; letter-spacing: -.04em; }
+#caja { border: 3px solid var(--fucsia); border-radius: 6px; }
+#caja i { position: absolute; width: 16px; height: 16px; background: var(--nieve); border: 3px solid var(--fucsia); border-radius: 3px; }
+.tres { perspective: 2400px; } .tres > div { position: absolute; transform-style: preserve-3d; }
+.chip { display: flex; align-items: center; gap: 16px; padding: 20px 30px; border-radius: 999px; background: var(--noche); color: var(--nieve); font: 600 30px Brico, 'Microsoft YaHei', sans-serif; white-space: nowrap; box-shadow: 0 24px 60px rgba(14, 14, 19, .3); }
+.chip b { width: 14px; height: 14px; border-radius: 50%; background: var(--fucsia); }
+.centro { left: 0; width: 1920px; text-align: center; }
+</style></head><body>
+<section id="s0" style="background:#ebe8ee">
+  <div id="dock"></div>
+  <svg id="anillos" width="1920" height="1080" style="left:0;top:0"></svg>
+  <div class="ico" id="gran" style="left:902px;top:482px"></div>
+  <p id="nombre" class="centro" style="top:750px;font-weight:800;font-size:64px;letter-spacing:-.03em">youtube2md</p>
+</section>
+<section id="s1"><div class="brillo"></div>
+  <h2 id="t1" style="left:130px;top:170px"></h2>
+  <div id="tab"></div>
+  <div id="md"><div class="fn"><b></b><b></b><b></b><span style="margin-left:12px">2026-12-16 - How to build a local RAG with Ollama [demo].md</span></div><div id="cod"></div></div>
+</section>
+<section id="s2"><div class="brillo" style="--x:50%;--y:50%"></div>
+  <div id="caja"><i style="left:-10px;top:-10px"></i><i style="right:-10px;top:-10px"></i><i style="left:-10px;bottom:-10px"></i><i style="right:-10px;bottom:-10px"></i></div>
+  <div id="lista" style="left:0;top:0"></div>
+</section>
+<section id="s3" style="background:var(--nieve);color:var(--noche)"><div class="brillo" style="--x:50%;--y:100%;background:radial-gradient(60% 55% at 50% 100%, rgba(255,61,154,.22), rgba(255,61,154,0) 70%)"></div>
+  <h2 id="t3" class="centro" style="top:96px;font-size:84px"></h2>
+  <div class="tres" style="left:0;top:0;width:1920px;height:1080px"><div id="pops" style="inset:0"></div></div>
+  <div id="chips"></div>
+</section>
+<section id="s4"><div class="brillo" style="--x:50%;--y:45%"></div>
+  <div class="ico" id="fin" style="left:830px;top:300px;width:260px;height:260px;border-radius:60px"></div>
+  <p id="wm" class="centro" style="top:560px;font-weight:800;font-size:150px;letter-spacing:-.045em;line-height:1">youtube2md</p>
+  <p id="lema" class="centro" style="top:752px;font-size:40px;color:var(--gris)"></p>
+  <p id="url" class="centro" style="top:822px;font-size:36px;font-weight:700;color:var(--fucsia)">github.com/eyvercv/YouTube2MD</p>
+</section>
+<svg id="cur" width="44" height="56" viewBox="0 0 22 28" style="position:absolute;left:0;top:0;z-index:9;opacity:0;filter:drop-shadow(0 6px 10px rgba(0,0,0,.35))"><path d="M2 2v20l5.2-4.6 3.6 8.2 3.4-1.5-3.6-8.1 7-.4z" fill="#fff" stroke="#0e0e13" stroke-width="1.6" stroke-linejoin="round"/></svg>
+<script src="base.js"></script>
+<script>
+const T = {
+  en: { t1: 'One click.\n*A clean note.*', t3: 'Your library, *in your browser.*', chips: ['12 notes for your RAG', 'Outliers: 2× their average', 'No server, no account', 'Weekly goal: 30 .md'], lema: 'Videos to Markdown for your local RAG' },
+  es: { t1: 'Un clic.\n*Una nota limpia.*', t3: 'Tu biblioteca, *en tu navegador.*', chips: ['12 notas para tu RAG', 'Outliers: 2× su promedio', 'Sin servidor ni cuenta', 'Meta semanal: 30 .md'], lema: 'Videos a Markdown para tu RAG local' },
+  zh: { t1: '一键导出，\n*干净的笔记。*', t3: '你的资料库，*就在浏览器里。*', chips: ['12 篇笔记，供 RAG 使用', '爆款：平均值的 2 倍', '无需服务器和账号', '每周目标：30 篇 .md'], lema: '把视频转成 Markdown，供本地 RAG 使用' },
+}[LANG];
+
+// La almohadilla del ícono (icon.svg), con el play aparte para poder crecerlo.
+const HASH = 'M28 8L40 8L38.333 22L64.333 22L66 8L78 8L76.333 22L92 22L92 34L74.905 34L71.095 66L90 66L90 78L69.667 78L68 92L56 92L57.667 78L31.667 78L30 92L18 92L19.667 78L6 78L6 66L21.095 66L24.905 34L8 34L8 22L26.333 22ZM36.905 34L33.095 66L59.095 66L62.905 34L36.905 34Z';
+const tile = (id) => `<svg viewBox="0 0 100 100"><rect width="100" height="100" fill="#0e0e13"/><g transform="translate(22 22) scale(.56)"><path fill="#faf7f9" fill-rule="evenodd" d="${HASH}"/><path id="${id}" fill="#ff3d9a" d="M40 39L59 50L40 61Z" style="transform-origin:46px 50px"/></g></svg>`;
+// Íconos genéricos del dock: notas, terminal, carpeta y sol. Ninguno es de otra marca.
+const otros = [
+  `<rect width="100" height="100" fill="#fff"/><g stroke="#c9c5cf" stroke-width="6" stroke-linecap="round"><path d="M26 36h48M26 52h48M26 68h30"/></g>`,
+  `<rect width="100" height="100" fill="#2b2b33"/><path d="M28 38l14 12-14 12" fill="none" stroke="#d6d3dc" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"/><path d="M50 64h22" stroke="#d6d3dc" stroke-width="7" stroke-linecap="round"/>`,
+  null,
+  `<rect width="100" height="100" fill="#dfe6f2"/><path d="M22 34a6 6 0 0 1 6-6h14l6 7h24a6 6 0 0 1 6 6v25a6 6 0 0 1-6 6H28a6 6 0 0 1-6-6z" fill="#8aa0c4"/>`,
+  `<rect width="100" height="100" fill="#f3e6d8"/><circle cx="50" cy="50" r="17" fill="#e0a466"/><g stroke="#e0a466" stroke-width="6" stroke-linecap="round"><path d="M50 18v8M50 74v8M18 50h8M74 50h8M27 27l6 6M67 67l6 6M27 73l6-6M67 33l6-6"/></g>`,
+];
+$('#dock').innerHTML = otros.map((s, i) => `<div class="ico" id="d${i}" style="left:${20 + i * 134}px;top:20px">${s ? `<svg viewBox="0 0 100 100">${s}</svg>` : tile('p0')}</div>`).join('');
+$('#gran').innerHTML = tile('p1'); $('#fin').innerHTML = tile('p2');
+$('#t1').innerHTML = partir(T.t1); $('#t3').innerHTML = partir(T.t3); $('#lema').textContent = T.lema;
+
+// Recorte de una captura real (760 px de ancho, a escala 2): [x, y, ancho, alto]; k = escala en pantalla.
+const recorte = (src, [x, y, w, h], k, left, top, r, sombra, id = '') =>
+  `<div class="rec" ${id && `id="${id}"`} style="left:${left}px;top:${top}px;width:${w * k}px;height:${h * k}px;border-radius:${r}px;background-image:url(../../docs/fuente/capturas/${src}.png);background-size:${760 * k}px auto;background-position:${-x * k}px ${-y * k}px;box-shadow:${sombra}"></div>`;
+$('#tab').outerHTML = recorte('oscuro', [32, 130, 694, 244], 1, 130, 500, 24, '0 50px 120px rgba(0,0,0,.5), 0 0 0 1px #2a2a33', 'tab');
+const POPS = [['oscuro', -540, 16], ['claro', 0, 0], ['ajustes', 540, -16]];
+$('#pops').innerHTML = POPS.map(([s, dx], i) => recorte(s, [0, 0, 760, 1500], .6, 732 + dx, 300, 30, '0 50px 120px rgba(14,14,19,.28)', 'pp' + i)).join('');
+const CHIPS = [[110, 470], [1450, 420], [150, 830], [1450, 810]];
+$('#chips').innerHTML = T.chips.map((c, i) => `<div class="chip" style="position:absolute;left:${CHIPS[i][0]}px;top:${CHIPS[i][1]}px"><b></b>${c}</div>`).join('');
+
+// La nota que exporta parser.js (note): front matter YAML y el cuerpo. Datos de ejemplo.
+const COD = [['g', '---'], ['k', 'title', '"How to build a local RAG with Ollama"'], ['k', 'channel', '"Sample Channel"'], ['k', 'type', 'youtube_transcript'],
+  ['k', 'exported_at', '2026-12-16T10:24:00-05:00'], ['k', 'has_timestamps', 'false'], ['g', '---'], ['t', ''], ['h', '# How to build a local RAG with Ollama'], ['t', ''],
+  ['h', '## Source context'], ['t', '- **Channel:** Sample Channel'], ['t', ''], ['h', '## Transcript'], ['t', 'Start with Ollama and a small model. ^demo-1']];
+$('#cod').innerHTML = COD.map(([c, a, b]) => `<div>${b ? `<span class="k">${a}:</span> <span class="t">${b}</span>` : `<span class="${c}">${a}</span>`}</div>`).join('');
+
+const PAL = ['YouTube', 'Instagram', 'TikTok', 'Facebook', 'Markdown', 'CSV', 'Excel', 'Obsidian', 'Ollama'];
+$('#lista').innerHTML = PAL.map((p) => `<div><span>${p}</span></div>`).join('');
+let anchos = [];
+function medir() { $('#s2').style.display = 'block'; anchos = $$('#lista span').map((s) => s.getBoundingClientRect().width); $('#s2').style.display = 'none'; }
+
+const S = [0, 4.4, 9.4, 13.9, 18.6];
+window.DUR = 23.4;
+const flecha = (x, y, clic, op) => pon('#cur', { opacity: op, transform: `translate(${x - 4}px, ${y - 4}px) scale(${1 - .2 * clic})` });
+
+window.render = (t) => {
+  pon('#cur', { opacity: 0 });
+  let l = escena('#s0', t, S[0], S[1], { fi: .01, salida: 'corta' });
+  if (l !== null) { // clic en el dock: el ícono se abre en anillos de marca y luego cubre la pantalla de noche
+    const c = mueve(P(l, .35, 1)), clic = Math.max(0, 1 - Math.abs(l - 1.42) / .13);
+    flecha(lerp(1420, 968, c), lerp(880, 552, c), clic, P(l, .25, .25) * (1 - P(l, 1.7, .25)));
+    pon('#dock', { transform: `translateY(${(1 - sale(P(l, 0, .7))) * 40}px) scale(${1 + .03 * P(l, 0, 1.6)})`, opacity: P(l, 0, .4) });
+    $('#d2').style.transform = `scale(${1 - .1 * clic})`;
+    const k = expo(P(l, 1.55, 1.15)), R = lerp(58, 1300, k), b = 1 + .05 * P(l, 1.6, 2.8);
+    $('#anillos').innerHTML = l < 1.55 ? '' : `<defs><clipPath id="ab"><circle cx="960" cy="540" r="${R}"/></clipPath></defs><g clip-path="url(#ab)" transform="translate(960 540) scale(${b}) translate(-960 -540)">`
+      + [[1200, '#5c0834'], [900, '#8b0d4f'], [660, '#b0175f'], [460, '#d81f74'], [300, '#ff3d9a']].map(([r, f]) => `<circle cx="960" cy="540" r="${r}" fill="${f}"/>`).join('') + '</g>';
+    const g = expo(P(l, 1.55, 1.1)), cubre = entra(P(l, 3.65, .75)), s = lerp(1, 2.6, g) * lerp(1, 22, cubre);
+    pon('#gran', { opacity: l < 1.5 ? 0 : 1, transform: `translateY(${-28 * g * (1 - cubre)}px) scale(${s})`, borderRadius: `${27 * (1 - cubre)}px`, boxShadow: `0 ${30 * g}px ${70 * g}px rgba(40,0,20,${.45 * g * (1 - cubre)})` });
+    $('#p1').style.transform = `scale(${1 + .35 * Math.sin(Math.PI * P(l, 2.1, .5))})`;
+    aparece('#nombre', l, 2.3, { hasta: 3.35 }); $('#nombre').style.color = '#faf7f9';
+  }
+  l = escena('#s1', t, S[1], S[2], { fi: .3, salida: 'desenfoca' });
+  if (l !== null) { // un clic en «Export this video» y la nota se escribe a la derecha
+    palabras('#t1', l, .15);
+    aparece('#tab', l, .5, { y: 40 });
+    const c = mueve(P(l, .7, .9)), clic = Math.max(0, 1 - Math.abs(l - 1.75) / .13);
+    flecha(lerp(760, 330, c), lerp(980, 652, c), clic, P(l, .65, .25) * (1 - P(l, 2.3, .3)));
+    $('#tab').style.transform += ` scale(${1 - .015 * clic})`;
+    const m = sale(P(l, 1.85, .8));
+    pon('#md', { opacity: m, transform: `translateX(${(1 - m) * 140}px) rotate(${(1 - m) * 2}deg)` });
+    $$('#cod > div').forEach((d, i) => { const k = sale(P(l, 2.05 + i * .1, .35)); pon(d, { opacity: k, transform: `translateX(${(1 - k) * -16}px)` }); });
+    $('#s1 .brillo').style.setProperty('--x', `${70 - 6 * P(l, 0, 5)}%`);
+  }
+  l = escena('#s2', t, S[2], S[3], { fi: .3, salida: 'desenfoca' });
+  if (l !== null) { // cuatro redes y la selección se queda en Markdown
+    let pos = 0; for (let j = 0; j < 4; j++) pos += mueve(P(l, .7 + j * .55, .36));
+    const y0 = 540 - 80 - (lerp(.4, 0, sale(P(l, 0, 1)))) * 160;
+    $$('#lista > div').forEach((d, i) => { const dd = Math.abs(i - pos); pon(d, { top: `${y0 + (i - pos) * 160}px`, opacity: clamp(1 - dd * .5, .1, 1) * P(l, 0, .4), color: tinte('#a3a0ab', '#faf7f9', 1 - dd) }); });
+    const i0 = Math.floor(pos), f = pos - i0, w = lerp(anchos[i0], anchos[Math.min(i0 + 1, 8)] ?? anchos[i0], f) + 56, llena = sale(P(l, 3.25, .35));
+    pon('#caja', { left: `${960 - w / 2}px`, top: `${540 - 82}px`, width: `${w}px`, height: '164px', opacity: P(l, .35, .3), background: tinte('rgba(255,61,154,0)', '#ff3d9a', llena) });
+    if (llena) $$('#lista > div')[4].style.color = tinte('#faf7f9', '#0e0e13', llena);
+  }
+  l = escena('#s3', t, S[3], S[4], { fi: .35, salida: 'desenfoca' });
+  if (l !== null) { // tres popups reales en 3D y lo que cuentan
+    palabras('#t3', l, .15);
+    POPS.forEach(([, , ry], i) => { const k = expo(P(l, .3 + [1, 0, 2][i] * .14, 1.6)); $('#pp' + i).style.transform = `translate3d(0, ${(1 - k) * 620 - l * 9}px, ${i === 1 ? 80 : 0}px) rotateY(${ry * k + (1 - k) * ry * 2}deg)`; });
+    $$('.chip').forEach((c, i) => { const k = sale(P(l, 1.2 + i * .22, .6)); pon(c, { opacity: k, transform: `translateY(${(1 - k) * 30 - l * (i % 2 ? 6 : 4)}px) scale(${.92 + .08 * k})` }); });
+  }
+  l = escena('#s4', t, S[4], window.DUR + 1, { fi: .3 });
+  if (l !== null) { // ícono, logo y dirección
+    const k = muelle(l, 1.1, 6.5), up = mueve(P(l, 1.1, .9));
+    pon('#fin', { transform: `translateY(${-118 * up}px) scale(${Math.max(0, k) * lerp(1, .62, up)})`, boxShadow: `0 40px 100px rgba(255,61,154,${.28 * (1 - up * .5)})` });
+    $('#p2').style.transform = `scale(${sale(P(l, .45, .6))})`;
+    aparece('#wm', l, 1.4, { y: 30, blur: 12 }); $('#wm').style.marginTop = `${-60 * up}px`;
+    aparece('#lema', l, 1.85); aparece('#url', l, 2.05);
+    $('#lema').style.marginTop = $('#url').style.marginTop = '-60px';
+  }
+};
+window.listo = Promise.all([...['800 96px Brico', '600 30px Brico', '400 40px Brico'].map((f) => document.fonts.load(f)),
+  ...['oscuro', 'claro', 'ajustes'].map((n) => { const i = new Image(); i.src = `../../docs/fuente/capturas/${n}.png`; return i.decode(); })]).then(medir);
+</script></body></html>
