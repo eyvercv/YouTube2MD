@@ -3,7 +3,7 @@
  "musica": [
   {
    "archivo": "~/Sonidos/canciones/[Hype] GLWZBLL.mp3",
-   "desde": 31.38,
+   "desde": 36.43,
    "en": 1.6,
    "hasta": 23.4,
    "fundido": 0.05
@@ -17,12 +17,12 @@
   },
   {
    "archivo": "~/Sonidos/gumroad-harrisonniap/sfx-essentials/Essentials SFX Pack/Cinematic Impact.WAV",
-   "t": 1.6,
+   "t": 1.225,
    "db": -6
   },
   {
    "archivo": "~/Sonidos/gumroad-harrisonniap/sfx-essentials/Essentials SFX Pack/Woosh.WAV",
-   "t": 4.1,
+   "t": 4.27,
    "db": -8
   },
   {
@@ -42,12 +42,12 @@
   },
   {
    "archivo": "~/Sonidos/gumroad-harrisonniap/sfx-essentials/Essentials SFX Pack/Gear.WAV",
-   "t": 10.5,
+   "t": 10.263,
    "db": -12
   },
   {
    "archivo": "~/Sonidos/gumroad-harrisonniap/sfx-essentials/Essentials SFX Pack/Gear.WAV",
-   "t": 11.7,
+   "t": 11.363,
    "db": -12
   },
   {
@@ -57,7 +57,7 @@
   },
   {
    "archivo": "~/Sonidos/gumroad-harrisonniap/sfx-essentials/Essentials SFX Pack/Woosh.WAV",
-   "t": 13.6,
+   "t": 13.97,
    "db": -8
   },
   {
@@ -72,7 +72,7 @@
   },
   {
    "archivo": "~/Sonidos/gumroad-harrisonniap/sfx-essentials/Essentials SFX Pack/Cinematic Impact.WAV",
-   "t": 18.6,
+   "t": 18.192,
    "db": -7
   },
   {
